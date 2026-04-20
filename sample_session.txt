@@ -1,0 +1,167 @@
+===================================================
+  MUSIC PLAYER — SAMPLE SESSION WALKTHROUGH
+  (This shows what a typical use session looks like)
+===================================================
+
+STEP 1: Run the program
+-----------------------
+Command: python music_player.py
+
+You will see the main menu with a banner like this:
+
+╔════════════════════════════════════════════╗
+║           ♪  MUSIC PLAYER  ♪              ║
+╚════════════════════════════════════════════╝
+
+  Active playlist: [no playlist selected]
+
+  ── Playlist ──
+  1 Create Playlist        2 Select Playlist
+  3 Show All Playlists
+  ...
+
+
+STEP 2: Create a playlist
+-------------------------
+Press: 1
+Type:  My Chill Mix
+Press: Enter
+
+Output: ✔ Playlist 'My Chill Mix' created!
+Press Enter to continue.
+
+
+STEP 3: Select the playlist
+----------------------------
+Press: 2
+You will see:  ♫ My Chill Mix  [0 songs]
+Type:  My Chill Mix
+Press: Enter
+
+Output: ✔ Switched to playlist 'My Chill Mix'.
+The banner now shows: Active playlist: [My Chill Mix]
+
+
+STEP 4: Add some songs
+-----------------------
+Press: 4
+
+You will see a numbered list like:
+  1. Vaathi Coming  by Anirudh Ravichander
+  2. Believer       by Imagine Dragons
+  3. Butta Bomma    by Armaan Malik
+  ...
+
+Type: 2
+Press: Enter
+
+Output: ✔ 'Believer' by Imagine Dragons added to 'My Chill Mix'.
+
+Repeat to add more songs (e.g. press 4 again, pick 5 for "Faded").
+
+
+STEP 5: Play a song
+-------------------
+Press: 8
+
+You see the song list:
+  1. Believer  –  Imagine Dragons   ☆☆☆☆☆   0 plays
+  2. Faded     –  Alan Walker       ☆☆☆☆☆   0 plays
+
+Type: 1
+Press: Enter
+
+The "Now Playing" screen appears:
+
+╔════════════════════════════════════════════╗
+║              ♪  NOW PLAYING  ♪            ║
+╚════════════════════════════════════════════╝
+
+  ▶️  PLAYING
+  Believer
+  by Imagine Dragons
+  Rating : ☆☆☆☆☆  (unrated)
+  Plays  : 0
+
+  ┌─ Lyrics ───────────────────────────────┐
+    First things first
+    I'ma say all the words inside my head
+    ...
+
+
+STEP 6: Rate the song
+---------------------
+While in playback, press: 5
+Type: 4
+Press: Enter
+
+Output: ★  Rated 4/5!
+Press Enter to continue.
+
+The rating now shows: ★★★★☆
+
+
+STEP 7: Mark as favourite
+--------------------------
+Press: 3
+Output: ♥️  Added to favourites!
+Press Enter to continue.
+
+The display now shows: ♥️ FAVOURITE next to the title.
+
+
+STEP 8: Go to next song
+-----------------------
+Press: 1
+You are now on "Faded" by Alan Walker.
+
+
+STEP 9: Exit playback
+---------------------
+Press: 0
+You return to the main menu.
+
+
+STEP 10: View statistics
+--------------------------
+Press: 9
+
+Output:
+  ── Playlist Stats — 'My Chill Mix' ──────┐
+  Total songs    : 2
+  Total plays    : 1
+  Favourites     : 1 ♥️
+  Avg rating     : 4.0 / 5
+  Most played    : Believer (1 plays)
+  Highest rated  : Believer (★★★★)
+  Repeat mode    : OFF
+
+
+STEP 11: Export the playlist
+-----------------------------
+Press: E
+
+Output: ✔ Exported to 'My_Chill_Mix_playlist.txt'
+
+A file named My_Chill_Mix_playlist.txt is created in the same
+folder as music_player.py.  Open it in any text editor to see:
+
+==================================================
+  Playlist: My Chill Mix
+  Exported: 2025-08-10 14:32:05
+==================================================
+
+1. Believer - Imagine Dragons [FAVOURITE]
+   Rating: ★★★★☆  |  Plays: 1
+
+2. Faded - Alan Walker
+   Rating: ☆☆☆☆☆  |  Plays: 0
+
+
+STEP 12: Exit the program
+--------------------------
+Press: 0
+
+╔════════════════════════════════════════════╗
+║     Goodbye! Keep the music playing ♪     ║
+╚════════════════════════════════════════════╝
